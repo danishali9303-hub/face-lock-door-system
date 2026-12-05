@@ -1,0 +1,22 @@
+Timestamp,Name,Action,Role,ShiftDurationSec
+2026-11-20 11:05:22,juned,CHECK-IN,Level 1 - Standard,0
+2026-11-20 11:05:25,MULTIPLE_PERSONS,TAILGATING_ALERT,Security Override,0
+2026-11-20 11:06:11,juned,CHECK-OUT,Level 1 - Standard,6h 29m
+2026-11-20 11:06:41,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 11:08:14,ADMIN_OVERRIDE,CHECK-IN,Remote Unlock,0
+2026-11-20 11:08:29,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 11:17:26,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 11:17:55,Danish,CHECK-IN,Vault Manager / Senior Admin,0
+2026-11-20 11:18:14,arnab,CHECK-IN,Level 1 - Standard,0
+2026-11-20 11:18:16,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 11:18:21,MULTIPLE_PERSONS,TAILGATING_ALERT,Security Override,0
+2026-11-20 12:21:40,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 12:21:40,arnab,CHECK-IN,Level 1 - Standard,0
+2026-11-20 12:35:39,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 12:35:45,Danish,CHECK-IN,Vault Manager / Senior Admin,0
+2026-11-20 12:36:10,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 12:36:15,Danish,CHECK-OUT,Vault Manager / Senior Admin,4h 2m
+2026-11-20 12:36:40,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 12:36:51,Danish,CHECK-IN,Vault Manager / Senior Admin,0
+2026-11-20 12:37:25,Unknown,INTRUDER_ALERT,Unassigned,0
+2026-11-20 12:37:44,Danish,CHECK-OUT,Vault Manager / Senior Admin,7h 4m
